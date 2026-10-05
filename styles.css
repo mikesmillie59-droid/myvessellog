@@ -352,3 +352,23 @@ h3 { line-height: 1.2; }
 .choice-visual.phone-visual { display: flex; justify-content: center; align-items: flex-start; padding-top: 16px; background: radial-gradient(260px 180px at 50% 100%, rgba(83,196,216,.16), transparent 70%), #071824; }
 .phone-frame { width: 200px; border: 6px solid #22384a; border-bottom: 0; border-radius: 24px 24px 0 0; overflow: hidden; background: #0b1622; box-shadow: 0 14px 40px rgba(0,0,0,.35); }
 .phone-frame img { width: 100%; height: auto; }
+
+/* ---- Email sign-up (Formspree) ---- */
+[hidden] { display: none !important; }
+.signup-band { display: grid; grid-template-columns: 1fr minmax(300px, 440px); gap: 34px; align-items: center; padding: 34px 36px; border-left: 4px solid var(--brass); }
+.signup-band h3 { font-size: 26px; margin-bottom: 8px; }
+.signup-band p { color: var(--muted); margin: 0; }
+.signup-form { display: grid; gap: 10px; }
+.signup-form label { font-size: 14px; color: var(--muted); }
+.signup-row { display: flex; gap: 10px; }
+.signup-row input { flex: 1; min-width: 0; min-height: 48px; padding: 0 14px; border-radius: 12px; border: 1px solid rgba(83,196,216,.42); background: rgba(255,255,255,.06); color: var(--white); font: inherit; font-size: 16px; }
+.signup-row input::placeholder { color: #7f9aa7; }
+.signup-row input:focus-visible { outline: 3px solid var(--teal); outline-offset: 2px; }
+.signup-row .btn { white-space: nowrap; }
+.signup-small { font-size: 13px !important; }
+.signup-msg { min-height: 1.4em; font-weight: 600; margin: 0 !important; }
+.signup-msg.ok { color: var(--green) !important; }
+.signup-msg.err { color: var(--red) !important; }
+.hp { position: absolute !important; left: -9999px !important; width: 1px; height: 1px; opacity: 0; }
+@media (max-width: 920px) { .signup-band { grid-template-columns: 1fr; gap: 22px; } }
+@media (max-width: 620px) { .signup-band { padding: 25px; } .signup-row { flex-direction: column; } .signup-row .btn { width: 100%; justify-content: center; } }

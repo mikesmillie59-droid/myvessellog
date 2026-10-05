@@ -16,7 +16,7 @@ This is the multi-page website for **My Vessel Apps**, hosted with GitHub Pages 
 ## Shared assets
 
 - `styles.css` — shared website styling.
-- `site.js` — mobile navigation, year and safe Stripe-placeholder behaviour.
+- `site.js` — mobile navigation, year, email sign-up and visitor counter. **The two settings at the very top of this file** hold the Formspree address and Cloudflare token.
 - `helm-demo.css` and `helm-demo.js` — simulated demonstration styling and behaviour.
 - `my-vessel-logo.svg` — sharp website logo.
 - `my-vessel-logo.png` — transparent 512px logo fallback.
@@ -50,3 +50,10 @@ Upload every file in this package to the root of the GitHub repository `mikesmil
 The demo uses a static LINZ reference chart screenshot, fictional coordinates and simulated movement at 8 knots. It does not request GPS, notification, wake-lock or persistent-storage permission. Spoken proximity alerts are optional and activate only after the visitor selects **Sound on**. Saved Places filters control both the sample map and list, while simulated proximity-alert logic remains active for hidden categories. Anchor Watch is demonstrated independently.
 
 My Helm is a supplementary reference aid. It is not a substitute for current official charts, compliant navigation equipment, prudent watchkeeping or a dedicated anchor alarm. LINZ chart images in the real app require internet access.
+
+## Email sign-up and visitor counter (added 5 Oct 2026)
+
+- A "Skipper's notes" email sign-up box sits on `weather.html` and `index.html`. Sign-ups go to Formspree, which emails each one to Mike. Each email says where the person signed up (home page, weather page or the weather app).
+- Cloudflare Web Analytics counts visitors to every page that loads `site.js`.
+- Both are switched on by filling in the two lines at the top of `site.js`. While they still say `PASTE_...`, the sign-up box is hidden and nothing is counted.
+- The My Helm Weather app (helm-weather repo, `index.html`) has the same two settings near the bottom of the file, plus a "From the skipper" section linking to My Helm and My Vessel Log.
